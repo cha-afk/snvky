@@ -1,51 +1,115 @@
+<a href="https://snvky.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.jpg" />
+    <img src="./assets/banner-light.jpg" alt="SNVKY — turn the idea in your head into something you can hold" width="100%" />
+  </picture>
+</a>
+
 <div align="center">
 
-# ⚡ SNVKY
-
-**Turn the idea in your head into something you can hold.**
-
-Describe a design in one sentence → AI draws it → see it on a real hoodie, tee, tote or mug → printed on demand and shipped to your door.
-
-<a href="https://snvky.com"><img src="https://img.shields.io/badge/live-snvky.com-7c3aed?style=for-the-badge" alt="snvky.com" /></a>
+<a href="https://snvky.com"><img src="https://img.shields.io/badge/%E2%86%92%20open%20the%20studio-snvky.com-7c3aed?style=for-the-badge" alt="snvky.com" /></a>
+<img src="https://img.shields.io/badge/status-live-22c55e?style=for-the-badge" alt="live" />
 <img src="https://img.shields.io/badge/source-private-1a1a1a?style=for-the-badge&logo=github" alt="private source" />
-<img src="https://img.shields.io/badge/ships%20to-Germany-1a1a1a?style=for-the-badge" alt="Germany" />
+<img src="https://img.shields.io/badge/ships%20to-Germany-1a1a1a?style=for-the-badge" alt="ships to Germany" />
+
+<br /><br />
+
+**Describe a design in one sentence. AI draws it. See it on a real product. We print it and ship it to your door.**
 
 </div>
 
 > [!NOTE]
 > This is a **public preview** of SNVKY. The product is live at **[snvky.com](https://snvky.com)**; the source code is private.
 
-<p align="center"><img src="./assets/hero.jpg" alt="SNVKY studio: a prompt, two AI designs, and the design on a hoodie" width="100%" /></p>
+<br />
 
-## How it works
+## ✦ How it works
 
-| | |
-|---|---|
-| **01 · Describe it** | One sentence in plain words. Pick a style if you want: retro, minimal, watercolour, line art. |
-| **02 · Pick, refine, preview** | Get two designs, choose one, tweak it (“make it bluer”), and see it on the product exactly where it'll be printed. |
-| **03 · We print and ship** | Pay securely, and the piece is made to order by a print partner. Every file is checked for quality before it prints. |
+<img src="./assets/how-it-works-art.jpg" alt="Describe it, pick and refine, printed and shipped" width="100%" />
 
-<p align="center"><img src="./assets/how-it-works.jpg" alt="How SNVKY works in three steps" width="100%" /></p>
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## Examples
+### 01 · Describe it
+One sentence in plain words. Add a style if you like: retro, minimal, watercolour or line art.
 
-<p align="center"><img src="./assets/examples.jpg" alt="Designs made in the SNVKY studio on a tee, a jersey and a tote" width="100%" /></p>
+</td>
+<td width="33%" valign="top">
 
-## Why SNVKY
+### 02 · Pick & refine
+Two designs to choose from. Tweak your favourite (“make it bluer”) and see it on the product, exactly where it'll print.
 
-- 💶 **Clear euro prices.** VAT and shipping shown before checkout, no surprises.
-- 🔍 **Print-quality check.** Every design is checked at real print size, and anything that would print blurry is flagged.
-- 👀 **A human checks every order** before it goes to print.
-- 🔒 **Secure payment through Stripe.** Card details are never seen or stored.
-- 🤖 **Honest about AI.** No brand logos, trademarks or famous characters.
-- 🇪🇺 **Your data stays yours.** Designs are stored privately, and you can delete your account at any time (GDPR).
+</td>
+<td width="33%" valign="top">
 
-## Products
+### 03 · Printed & shipped
+Pay securely, and it's made to order by a print partner. Every file is checked before it prints.
 
-Hoodie · T-shirt · Tote bag · Mug, and more on [snvky.com](https://snvky.com).
+</td>
+</tr>
+</table>
 
----
+<br />
+
+## ✦ Made for everyday & your walls
+
+<img src="./assets/products.jpg" alt="Hoodie, t-shirt, tote bag and mug with SNVKY designs" width="100%" />
+
+<p align="center"><b>Hoodie</b> &nbsp;·&nbsp; <b>T-shirt</b> &nbsp;·&nbsp; <b>Tote bag</b> &nbsp;·&nbsp; <b>Mug</b> &nbsp;·&nbsp; <a href="https://snvky.com">and more →</a></p>
+
+<br />
+
+## ✦ Why SNVKY
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+💶 **Clear euro prices**<br />
+<sub>VAT and shipping shown before checkout. No surprises.</sub>
+
+🔍 **Print-quality check**<br />
+<sub>Every design checked at real print size, and anything blurry is flagged.</sub>
+
+👀 **A human checks every order**<br />
+<sub>Before anything goes to print.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+🔒 **Secure payment through Stripe**<br />
+<sub>Card details are never seen or stored.</sub>
+
+🤖 **Honest about AI**<br />
+<sub>No brand logos, trademarks or famous characters.</sub>
+
+🇪🇺 **Your data stays yours**<br />
+<sub>Designs stored privately, and you can delete your account any time (GDPR).</sub>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## ✦ The real thing
+
+<details open>
+<summary><b>Live screenshots from snvky.com</b></summary>
+<br />
+
+<img src="./assets/hero.jpg" alt="SNVKY studio on snvky.com" width="100%" />
+<img src="./assets/examples.jpg" alt="Examples made in the SNVKY studio" width="100%" />
+
+</details>
+
+<br />
+
+<a href="https://snvky.com"><img src="./assets/cta.jpg" alt="Try SNVKY at snvky.com" width="100%" /></a>
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/cha-afk">Nayfer</a> · <a href="https://snvky.com">snvky.com</a></sub>
+  <sub>
+    <img src="./assets/icon.png" width="14" /> &nbsp;Built by <a href="https://github.com/cha-afk">Nayfer</a> · <a href="https://snvky.com">snvky.com</a>
+  </sub>
 </div>
